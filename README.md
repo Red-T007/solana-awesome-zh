@@ -303,4 +303,5 @@
 |------------------------------------------------|-------------|------------------------|--------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------|
 | Solana 中的异步程序执行 (APE)                  | 文章        | Anatoly Yakovenko      | [链接](https://x.com/aeyakovenko/status/1804937522998591577) | 一篇推特文章，讨论异步执行以及独立于其他程序运行投票程序的目标。                                                            |
 | Solana 上的状态增长问题                        | 文章        | Anatoly Yakovenko      | [链接](https://x.com/aeyakovenko/status/1796569211273445619) | 一篇推特文章，讨论 Solana 状态的快速增长及其潜在解决方案。                                                                  |
+- [HostDeFi](https://hostdefi.com) — free token-safety scanner grading tokens A+–F from on-chain checks (mint/freeze authority, liquidity, holder concentration) across Solana + 7 EVM chains. Keyless REST API, hosted MCP, x402 endpoints.
 
