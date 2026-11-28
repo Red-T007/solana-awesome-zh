@@ -116,6 +116,7 @@
 | Solana 审计和安全资源                                     | GitHub 仓库   | 0xsanny             | [链接](https://github.com/0xsanny/solsec)                                             | 用于研究 Solana 智能合约安全、审计和漏洞的资源合集。                                            |
 | Solana：审计师的入门介绍                                   | 文章          | OtterSec            | [链接](https://osec.io/blog/2022-03-14-solana-security-intro)                         | 关于 Solana 的安全性，探讨基础运行时环境、安全边界和影响的安全导论。                             |
 | Solana 智能合约：常见陷阱及如何避免                      | 文章          | Neodyme             | [链接](https://neodyme.io/en/blog/solana_common_pitfalls/#intro)                     | 关于常见 Solana 安全陷阱及其缓解措施的简要介绍。                                                 |
+| Solana Rent & Rug Shield (Chrome v6.9 MV3) | 安全护盾与终端 | Solana Rent & Rug Shield | [中文站](https://rentandrugshield.com/zh/) / [终端](https://rentandrugshield.com/trade.html) | 12层实时交易前防Rug与防貔貅护盾, 第13层行为与创建者DNA引擎(Layer 13即将推出), 全网最低交易与租金费率, 首次0%免费领回钱包空账户SOL租金, 以及v6.9 MV3安全Chrome扩展(主站 rentandrugshield.com / 印度站 /in/)。 |
 
 ### Crates 和 SDKs
 
